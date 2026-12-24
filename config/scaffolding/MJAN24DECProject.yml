@@ -26,28 +26,6 @@ packages:
   gitUsername: Karthik-V-IBM-10
   gitBranch: main
 services:
-- serviceName: project.mjan24dec.integrations:DBtest
-  packages:
-  - name: MJAN24DECProject
-    version: "1.0"
-  - name: DADA_GlobalVariable1
-    version: "1.0"
-  - name: SIQAJDBCAdapterTests
-    version: "1.0"
-  - name: WmJDBCAdapter
-    version: 10.3.0.0.34
-    wpmServer: https://packages.webmethods.io
-    wpmRegistry: licensed
-  - name: DADA_RefDataDocTypeTests
-    version: "1.0"
-- serviceName: SIQAJDBCAdapterTests.adapterServices:getData
-  packages:
-  - name: SIQAJDBCAdapterTests
-    version: "1.0"
-  - name: WmJDBCAdapter
-    version: 10.3.0.0.34
-    wpmServer: https://packages.webmethods.io
-    wpmRegistry: licensed
 - serviceName: project.mjan24dec.integrations:readGV
   packages:
   - name: MJAN24DECProject
