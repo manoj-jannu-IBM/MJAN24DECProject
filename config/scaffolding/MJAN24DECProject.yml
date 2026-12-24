@@ -25,29 +25,6 @@ packages:
   gitUrl: https://github.com/manoj-jannu-IBM
   gitUsername: Karthik-V-IBM-10
   gitBranch: main
-services:
-- serviceName: project.mjan24dec.integrations:readGV
-  packages:
-  - name: MJAN24DECProject
-    version: "1.0"
-  - name: DADA_GlobalVariable1
-    version: "1.0"
-  - name: SIQAJDBCAdapterTests
-    version: "1.0"
-  - name: WmJDBCAdapter
-    version: 10.3.0.0.34
-    wpmServer: https://packages.webmethods.io
-    wpmRegistry: licensed
-  - name: DADA_RefDataDocTypeTests
-    version: "1.0"
-- serviceName: GB_1:readGlobalvariable
-  packages:
-  - name: DADA_GlobalVariable1
-    version: "1.0"
-- serviceName: pub.globalVariable:getGlobalVariable
-  packages:
-  - name: WmPublic
-    version: 11.1.0.0.2110
 configurationVariables:
   jdbc.SAP TxStore Pool.maxConns: "10"
   jdbcfunc.SAPTxStore.failFastMode: false
